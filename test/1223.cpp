@@ -123,4 +123,5 @@ void main()
         }
         printf("\n");
     }
+    printf("haha");
 }
