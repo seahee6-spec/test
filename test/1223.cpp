@@ -111,17 +111,18 @@ void main()
     //    printf("\n");
     //}
     //역삼각형 만들기
-    for (int j = 0; j < 6; j++)
-    {
-        for (int i = 0; i < j+1; i++)
-        {
-            printf(" ");
-        }
-        for (int i = 0; i < 2 * (6 - j) - 1; i++)
-        {
-            printf("*");
-        }
-        printf("\n");
-    }
-    printf("haha");
+    //for (int j = 0; j < 6; j++)
+    //{
+    //    for (int i = 0; i < j+1; i++)
+    //    {
+    //        printf(" ");
+    //    }
+    //    for (int i = 0; i < 2 * (6 - j) - 1; i++)
+    //    {
+    //        printf("*");
+    //    }
+    //    printf("\n");
+    //}
+char a_array[3] = { 1,2,3 };
+
 }
